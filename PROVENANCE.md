@@ -10,9 +10,8 @@ NumPy and Matplotlib are installed as dependencies, not vendored source. Their
 respective distributions retain their own licenses and notices, as do transitive
 dependencies.
 
-No project-wide license grant has been declared in this staging repository.
-The maintainer must choose and review licensing before public distribution; this
-document does not relicense the initial README or any third-party material.
+The original code and documentation in this repository are released under the
+[MIT License](LICENSE). Third-party dependencies retain their own licenses.
 
 The viewer is offline software, not a hardware-validated acquisition backend or a
 complete NR receiver. Runtime outputs and user data are ignored by Git and must

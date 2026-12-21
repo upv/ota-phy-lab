@@ -94,4 +94,4 @@ constellation. Unknown metadata stays unknown.
 
 Runtime dependencies are NumPy and Matplotlib. Tests use the Python standard
 library plus these runtime dependencies. See [PROVENANCE.md](PROVENANCE.md) for
-source scope and licensing status.
+source scope. This project is available under the [MIT License](LICENSE).
