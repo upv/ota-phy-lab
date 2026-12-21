@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "IQ: four synthetic modulations",
+      "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/run_lab.py", "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": ["demo", "--example", "all", "--output", "runs/${input:runName}"]
+    },
+    {
+      "name": "IQ: tone with a gap",
+      "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/run_lab.py", "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": ["demo", "--example", "tone", "--output", "runs/${input:runName}"]
+    },
+    {
+      "name": "IQ: view recording or replay",
+      "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/run_lab.py", "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": ["view", "--input", "${input:manifest}", "--output", "runs/${input:runName}"]
+    }
+  ],
+  "inputs": [
+    {"id": "runName", "type": "promptString", "description": "New output folder name (existing results are preserved)", "default": "experiment-01"},
+    {"id": "manifest", "type": "promptString", "description": "Input recording.json path", "default": "data/example/recording.json"}
+  ]
+}
